@@ -61,4 +61,4 @@ Próximo egresado de Ingeniería en Sistemas Computacionales — TecNM Campus Tu
 ## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ricardeac)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricard.eac@gmail.com)
+[![ricard.eac@gmail.com](https://img.shields.io/badge/ricard.eac%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricard.eac@gmail.com)
